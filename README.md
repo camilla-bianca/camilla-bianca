@@ -3,11 +3,6 @@
 </p>
 
 <p align="center">
-  I love video games, so I build them.<br>
-  <sub>Unreal Engine · Unity · C++ · Blueprint · C#</sub>
-</p>
-
-<p align="center">
   <a href="https://camilla-bianca.github.io"><img src="assets/link-portfolio.svg" height="36" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/camilla-bianca/"><img src="assets/link-linkedin.svg" height="36" alt="LinkedIn"></a>
   <a href="mailto:cam.bianca@outlook.com"><img src="assets/link-email.svg" height="36" alt="Email"></a>

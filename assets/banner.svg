@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="296" viewBox="0 0 520 296" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="268" viewBox="0 0 520 268" role="img" aria-labelledby="t d">
 <title id="t">Camilla Bianca, Game Programmer</title>
 <desc id="d">Boot log: Unity and Golf Battle by Miniclip, Unreal Engine and Curse of the Crimson Stag by One-O-One Games.</desc>
 <style>
 .t{font-family:ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;font-size:13px}
-.cv{fill:#1E1E1E}
+.cv{fill:#010409}
 @keyframes r1{from{transform:translateX(0)}}
 .c1{transform:translateX(232.2px);animation:r1 0.7s steps(29,end) 0.2s backwards}
 @keyframes r2{from{transform:translateX(0)}}
@@ -21,21 +21,21 @@
 .cur{fill:#9985D6;animation:appear .01s linear 6.5s backwards,blink 1s steps(1) 6.5s infinite}
 @media (prefers-reduced-motion:reduce){.cv{animation:none}.cur{animation:none}}
 </style>
-<rect width="520" height="296" rx="8" fill="#1E1E1E"/>
-<text x="30" y="52" fill="#EDEDED" style="font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;font-size:20px;font-weight:500">Camilla Bianca</text>
-<text x="30" y="74" fill="#B5B5B5" style="font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;font-size:13px">Game Programmer</text>
-<text class="t" x="30" y="108" fill="#B5B5B5" textLength="226.2" lengthAdjust="spacing">&gt; Initialize portfolio ... <tspan fill="#9985D6">ok</tspan></text>
-<text class="t" x="30" y="144" fill="#B5B5B5" textLength="195.0" lengthAdjust="spacing">&gt; Initialize Unity ... <tspan fill="#9985D6">ok</tspan></text>
-<text class="t" x="30" y="168" fill="#B5B5B5" textLength="288.6" lengthAdjust="spacing">&gt; Load Golf Battle by Miniclip ... <tspan fill="#9985D6">ok</tspan></text>
-<text class="t" x="30" y="204" fill="#B5B5B5" textLength="257.4" lengthAdjust="spacing">&gt; Initialize Unreal Engine ... <tspan fill="#9985D6">ok</tspan></text>
-<text class="t" x="30" y="228" fill="#B5B5B5" textLength="452.4" lengthAdjust="spacing">&gt; Load Curse of the Crimson Stag by One-O-One Games ... <tspan fill="#9985D6">ok</tspan></text>
-<text class="t" x="30" y="264" fill="#EF9F27" textLength="358.8" lengthAdjust="spacing">&gt; Warning: no public repos found, see Projects</text>
-<rect class="cv c1" x="28" y="91" width="230.2" height="24"/>
-<rect class="cv c2" x="28" y="127" width="199.0" height="24"/>
-<rect class="cv c3" x="28" y="151" width="292.6" height="24"/>
-<rect class="cv c4" x="28" y="187" width="261.4" height="24"/>
-<rect class="cv c5" x="28" y="211" width="456.4" height="24"/>
-<rect class="cv c6" x="28" y="247" width="362.8" height="24"/>
-<rect class="cur" x="393.8" y="252" width="8" height="15"/>
-<rect x="0.5" y="0.5" width="519" height="295" rx="8" fill="none" stroke="#333333"/>
+<rect width="520" height="268" rx="8" fill="#010409"/>
+<text class="t" x="30" y="34" fill="#E6EDF3">Camilla Bianca <tspan fill="#6E7681">·</tspan> <tspan fill="#9985D6">Game Programmer</tspan></text>
+<line x1="0.5" y1="50.5" x2="519.5" y2="50.5" stroke="#30363D"/>
+<text class="t" x="30" y="82" fill="#B5B5B5" textLength="226.2" lengthAdjust="spacing">&gt; Initialize portfolio ... <tspan fill="#9985D6">ok</tspan></text>
+<text class="t" x="30" y="118" fill="#B5B5B5" textLength="195.0" lengthAdjust="spacing">&gt; Initialize Unity ... <tspan fill="#9985D6">ok</tspan></text>
+<text class="t" x="30" y="142" fill="#B5B5B5" textLength="288.6" lengthAdjust="spacing">&gt; Load Golf Battle by Miniclip ... <tspan fill="#9985D6">ok</tspan></text>
+<text class="t" x="30" y="178" fill="#B5B5B5" textLength="257.4" lengthAdjust="spacing">&gt; Initialize Unreal Engine ... <tspan fill="#9985D6">ok</tspan></text>
+<text class="t" x="30" y="202" fill="#B5B5B5" textLength="452.4" lengthAdjust="spacing">&gt; Load Curse of the Crimson Stag by One-O-One Games ... <tspan fill="#9985D6">ok</tspan></text>
+<text class="t" x="30" y="238" fill="#E3B341" textLength="358.8" lengthAdjust="spacing">&gt; Warning: no public repos found, see Projects</text>
+<rect class="cv c1" x="28" y="65" width="230.2" height="24"/>
+<rect class="cv c2" x="28" y="101" width="199.0" height="24"/>
+<rect class="cv c3" x="28" y="125" width="292.6" height="24"/>
+<rect class="cv c4" x="28" y="161" width="261.4" height="24"/>
+<rect class="cv c5" x="28" y="185" width="456.4" height="24"/>
+<rect class="cv c6" x="28" y="221" width="362.8" height="24"/>
+<rect class="cur" x="393.8" y="226" width="8" height="15"/>
+<rect x="0.5" y="0.5" width="519" height="267" rx="8" fill="none" stroke="#30363D"/>
 </svg>
