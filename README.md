@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://camilla-bianca.github.io"><img src="assets/banner.svg?v=3" width="520" alt="Camilla Bianca, Game Programmer. Boot log: Unity and Golf Battle by Miniclip, Unreal Engine and Curse of the Crimson Stag by One-O-One Games."></a>
+  <a href="https://camilla-bianca.github.io"><img src="assets/banner.svg?v=4" width="520" alt="Camilla Bianca, Game Programmer. Boot log: Unity and Golf Battle by Miniclip, Unreal Engine and Curse of the Crimson Stag by One-O-One Games."></a>
 </p>
 
 <p align="center">
